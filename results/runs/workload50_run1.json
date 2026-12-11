@@ -1,0 +1,36 @@
+{
+  "workload": "workload50.jsonl",
+  "cache_size": 20000,
+  "reset_db": true,
+  "keep_awake": true,
+  "finished_at": "2026-12-11 06:36:35",
+  "baseline": {
+    "total_selects": 280459,
+    "total_writes": 12713,
+    "avg_select_latency_s": 0.00021982331379123254,
+    "p95_select_latency_s": 0.0008689169771969318,
+    "avg_write_latency_s": 0.0003700200279755287
+  },
+  "cached": {
+    "total_selects": 280459,
+    "total_writes": 12713,
+    "cache_hit_ratio": 0.32684634830759574,
+    "avg_select_latency_s": 0.00017464190229796276,
+    "avg_hit_latency_s": 5.916981562258929e-06,
+    "avg_miss_latency_s": 0.0002565654335338189,
+    "p95_select_latency_s": 0.0008730000117793679,
+    "avg_write_latency_s": 0.0005287158137199376,
+    "invalidation_overhead_s_per_write": 0.00013726818511401872,
+    "cache_size": 20000,
+    "raw_cache_stats": {
+      "hits": 91667,
+      "misses": 188792,
+      "invalidations": 12713,
+      "invalidated_entries": 16888,
+      "invalidate_time_s": 1.74509043735452,
+      "lookup_time_s": 0.13160957884974778,
+      "db_time_s": 49.203894130536355
+    }
+  },
+  "speedup": 1.2587088831418256
+}

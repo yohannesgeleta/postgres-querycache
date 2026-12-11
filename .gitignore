@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Local environment settings (database passwords etc.)
+.env
+
+# Sample database archive: download it yourself (see README)
+dvdrental.tar
+dvdrental.zip
+
+# Uncompressed workloads: the repository keeps the .jsonl.gz versions
+*.jsonl
+

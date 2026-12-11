@@ -1,0 +1,10 @@
+# Tested with Python 3.11, psycopg2-binary 2.9.11 and matplotlib 3.10.7.
+# Everything else the project uses is in the Python standard library.
+
+# PostgreSQL driver (cache, benchmark, workload generator, tests).
+# The -binary build needs no compiler; for production you can use
+# psycopg2 (built from source against your libpq) instead.
+psycopg2-binary>=2.9,<3
+
+# Charts (plot_results.py only)
+matplotlib>=3.7
